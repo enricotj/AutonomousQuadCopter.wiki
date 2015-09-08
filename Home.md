@@ -6,3 +6,6 @@ https://trello.com/b/5vqJgPOk/autonomous-quadcopter
 # Daily Stand-ups
 ### 9-7-15
 https://docs.google.com/document/d/1N3GspPyNVJwRyQ32GdfeLBgLYJ8vO0fWK_xVBIYTaxU/edit
+
+# Initial Test Plan
+https://docs.google.com/document/d/1x4p3izjtp4QryeSU0l6qhWjNuH0DSAzcTYXnqHKmRT8/edit
