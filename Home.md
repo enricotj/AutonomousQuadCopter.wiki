@@ -12,3 +12,6 @@ https://docs.google.com/document/d/1icdZQBO0P0f8ASRSJexnKgFuggmiRIN8c6RAn-rnD9A/
 
 # Initial Test Plan
 https://docs.google.com/document/d/1x4p3izjtp4QryeSU0l6qhWjNuH0DSAzcTYXnqHKmRT8/edit
+
+# Problem Statement
+https://docs.google.com/document/d/1D-epR9gV4pCO5IP247JBvpzvj5MBwpjqBk2oXuNK3Xs/edit?usp=sharing
