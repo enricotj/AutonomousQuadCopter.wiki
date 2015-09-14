@@ -1,7 +1,7 @@
-### 9-7-15
+### 9-7-2015
 https://docs.google.com/document/d/1N3GspPyNVJwRyQ32GdfeLBgLYJ8vO0fWK_xVBIYTaxU/edit?usp=sharing
 
-### 9-8-15
+### 9-8-2015
 https://docs.google.com/document/d/1icdZQBO0P0f8ASRSJexnKgFuggmiRIN8c6RAn-rnD9A/edit?usp=sharing
 
 ### 9-10-2015
@@ -9,3 +9,6 @@ https://docs.google.com/document/d/1mSEiAKa2QFu6vU14PQiHFxLDZNLwYFy_2zOaIAMH7Sc/
 
 ### 9-11-2015
 https://docs.google.com/document/d/1k_e35aATa-rZl3DQ80V7NapCl53zgNxgB8iatI3_twE/edit?usp=sharing
+
+### 9-14-2015
+https://docs.google.com/document/d/1DqeQL_tJd2AoASouMKwpaL-TO1-OXn_JYSoaR71lbzw/edit?usp=sharing
