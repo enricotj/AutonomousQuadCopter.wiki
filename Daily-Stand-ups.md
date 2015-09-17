@@ -12,3 +12,6 @@ https://docs.google.com/document/d/1k_e35aATa-rZl3DQ80V7NapCl53zgNxgB8iatI3_twE/
 
 ### 9-14-2015
 https://docs.google.com/document/d/1DqeQL_tJd2AoASouMKwpaL-TO1-OXn_JYSoaR71lbzw/edit?usp=sharing
+
+### 9-17-2015
+https://docs.google.com/document/d/1S199TloCLeRwx-09kqPYgkdV9VBirrNy2Ta-QhpciK8/edit?usp=sharing
