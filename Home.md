@@ -11,3 +11,6 @@ https://docs.google.com/document/d/1x4p3izjtp4QryeSU0l6qhWjNuH0DSAzcTYXnqHKmRT8/
 
 # Problem Statement
 https://docs.google.com/document/d/1-vK_jQzxhNyuLNOT3R0r5SAl8ewzgFK3zPgXRsOeWW0/edit?usp=sharing
+
+# Reflections
+https://docs.google.com/document/d/1Z6S7F2RxiOz5TCnKPMOx3UX31ES3T8P3yQjeEHwjvfU/edit
