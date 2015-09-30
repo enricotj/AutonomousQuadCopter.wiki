@@ -18,3 +18,6 @@ https://docs.google.com/document/d/1S199TloCLeRwx-09kqPYgkdV9VBirrNy2Ta-QhpciK8/
 
 ### 9-18-2015
 https://docs.google.com/document/d/1Ny8e_gsA90--WYmZCEc-m4G2pdVyuy4aOAnhbGPvD_o/edit?usp=sharing
+
+### 9-28-2015
+https://docs.google.com/document/d/1hVJIeMDBZ7PRH7C_NjiXW-LEHrUX9ZnK-sa-cD0QH9E/edit?usp=sharing
