@@ -1,6 +1,7 @@
 basic commands:
 * sudo shutdown -h now
 * sudo raspi-config
+* sudo apt-get install
 
 git commands:
 * git pull
