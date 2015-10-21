@@ -15,3 +15,6 @@ git commands:
 picam commands:
 * sudo modprobe bcm2835-v4l2
 * sudo v4l2-ctl --overlay=1
+
+omxplayer:
+* sudo omxplayer -o hdmi <filename>
