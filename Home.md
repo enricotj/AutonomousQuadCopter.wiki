@@ -14,3 +14,5 @@ https://docs.google.com/document/d/1-vK_jQzxhNyuLNOT3R0r5SAl8ewzgFK3zPgXRsOeWW0/
 
 # Reflections
 https://docs.google.com/document/d/1Z6S7F2RxiOz5TCnKPMOx3UX31ES3T8P3yQjeEHwjvfU/edit
+
+#Pi commands
