@@ -18,3 +18,10 @@ picam commands:
 
 omxplayer:
 * sudo omxplayer -o hdmi <filename>
+
+vi:
+* a (append at cursor)
+* i (insert at cursor)
+* x (delete character at cursor)
+* : x (saves and exits)
+* : q! (quits)
