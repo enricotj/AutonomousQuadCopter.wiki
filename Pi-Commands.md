@@ -20,10 +20,10 @@ omxplayer:
 * sudo omxplayer -o hdmi <filename>
 
 wifi configuration:
-sudo ifdown wlan0 (stops wifi)
-sudo ifup wlan0 (starts wifi)
-sudo ./interfaces /etc/network/interfaces (configures for ethernet)
-sudo ./quadcopter/interfaces /etc/network/interfaces (configures for gopro)
+* sudo ifdown wlan0 (stops wifi)
+* sudo ifup wlan0 (starts wifi)
+* sudo ./interfaces /etc/network/interfaces (configures for ethernet)
+* sudo ./quadcopter/interfaces /etc/network/interfaces (configures for gopro)
 
 vi:
 * a (append at cursor)
