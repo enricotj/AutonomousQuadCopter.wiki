@@ -18,3 +18,6 @@ https://docs.google.com/document/d/1Z6S7F2RxiOz5TCnKPMOx3UX31ES3T8P3yQjeEHwjvfU/
 
 #Pi commands
 https://github.com/enricotj/AutonomousQuadCopter/wiki/Pi-Commands
+
+#Packages installed on Pi
+https://github.com/enricotj/AutonomousQuadCopter/wiki/Packages-installed-on-raspberry-pi
