@@ -27,4 +27,4 @@ https://docs.google.com/document/d/1-fSduU7wZ7xSgGDrc4u49aBJxG9yq7oE8iVf3sXmn0Q/
 
 
 Daily standups have been discontinued.  We are currently running weekly large team meetings to discuss week long goals and responsibilities.  The weekly goals and responsibilities can be found here:
-https://docs.google.com/spreadsheets/d/12JrG9Pn7fb7EF9gusTBjnTrhRjkWAF-8fq58unAy0nk/edit#gid=1444354467
+https://docs.google.com/spreadsheets/d/12JrG9Pn7fb7EF9gusTBjnTrhRjkWAF-8fq58unAy0nk/edit#gid=986382871
